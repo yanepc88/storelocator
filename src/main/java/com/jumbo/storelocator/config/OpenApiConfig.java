@@ -17,6 +17,6 @@ public class OpenApiConfig {
                         .description("REST API to find the nearest Jumbo stores to a given location")
                         .contact(new Contact()
                                 .name("Yanet")
-                                .email("your-email@example.com")));
+                                .email("yane44@gmail.com")));
     }
 }
