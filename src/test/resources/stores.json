@@ -1,0 +1,54 @@
+{
+  "stores": [
+    {
+      "uuid": "test-uuid-1",
+      "addressName": "Jumbo Test Delft",
+      "city": "Delft",
+      "postalCode": "2611 DC",
+      "street": "Teststraat",
+      "street2": "1",
+      "street3": "",
+      "latitude": 52.009115,
+      "longitude": 4.36472,
+      "complexNumber": "10001",
+      "todayOpen": "08:00",
+      "todayClose": "22:00",
+      "locationType": "Supermarkt",
+      "sapStoreID": "9001",
+      "collectionPoint": true
+    },
+    {
+      "uuid": "test-uuid-2",
+      "addressName": "Jumbo Test Den Haag",
+      "city": "Den Haag",
+      "postalCode": "2496 SE",
+      "street": "Testlaan",
+      "street2": "5",
+      "street3": "",
+      "latitude": 52.041106,
+      "longitude": 4.369199,
+      "complexNumber": "10002",
+      "todayOpen": "08:00",
+      "todayClose": "21:00",
+      "locationType": "SupermarktPuP",
+      "sapStoreID": "9002",
+      "collectionPoint": false
+    },
+    {
+      "uuid": "test-uuid-3",
+      "addressName": "Jumbo Test Rotterdam",
+      "city": "Rotterdam",
+      "postalCode": "3011 AA",
+      "street": "Testweg",
+      "street2": "10",
+      "street3": "",
+      "latitude": 51.9225,
+      "longitude": 4.47917,
+      "complexNumber": "10003",
+      "todayOpen": "08:00",
+      "todayClose": "20:00",
+      "locationType": "Supermarkt",
+      "sapStoreID": "9003"
+    }
+  ]
+}
